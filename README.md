@@ -41,3 +41,5 @@ Credit Card Fraud Detection Dataset containing transaction details and fraud lab
 
 3. Run:
    python main.py
+## Project Status
+Completed successfully.
